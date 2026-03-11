@@ -1,1 +1,1 @@
-# wandersouljournal
+# wandersouljournal.com
